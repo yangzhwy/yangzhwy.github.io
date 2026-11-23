@@ -21,6 +21,8 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
 
     [H5 Sosa 2007](/documents/VEHandout5_Sosa_2007.pdf)
 
+    [H6 Greco 2007](./documents/VEHandout6_Greco.pdf)
+
   * Readings
 
     [W2 Gettier 1963](/documents/W1_Gettier_1963.pdf)
@@ -30,5 +32,21 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
     [W4 Sosa 2003](/documents/W4_Sosa_2003.pdf)
 
     [W5 Sosa 2007](/documents/W5_Sosa_§2_2007.pdf.pdf)
+
+    [W6 Greco 2007](./documents/W6_Greco_2007.pdf)
+
+    [W7 Kelp 2013](./documents/W7_Kelp_2013.pdf)
+
+    [W8 Baehr 2011](./documents/W8_Baehr_§6_2011.pdf)
+
+    [W9 Battaly 2008](./documents/W9_Battaly_2008.pdf)
+
+    [W10 Greco 2012](./documents/W10_Greco_2012.pdf)
+
+    [W11 Turri 2011](./documents/W11_Turri_2011.pdf)
+
+    [W12 Beddor Pavese 2020](./documents/W12_Beddor_Pavese_2020.pdf)
+
+    [W13 Miracchi 2015](./documents/W13_Miracchi_VE_2015.pdf)
 
 Please see [LSF]() for more information.
