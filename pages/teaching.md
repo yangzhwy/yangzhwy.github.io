@@ -21,7 +21,9 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
 
     [H5 Sosa 2007](/documents/VEHandout5_Sosa_2007.pdf)
 
-    [H6 Greco 2007](./documents/VEHandout6_Greco.pdf)
+    [H6 Greco 2007](/documents/VEHandout6_Greco.pdf)
+
+    [H7 Kelp 2013](/documents/VEHandout7_Kelp_2013.pdf)
 
   * Readings
 

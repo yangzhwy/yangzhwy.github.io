@@ -1,5 +1,6 @@
 ---
 title: Bio
+permalink: /
 portrait: /assets/images/pic.jpg
 portrait_alt: 
 ---
