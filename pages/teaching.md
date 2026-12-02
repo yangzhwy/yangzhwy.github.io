@@ -9,6 +9,7 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
 
 * Virtue Epistemology (BA)
   * [Syllabus](/documents/Syllabus_VE_WS202627_Yang.pdf)
+  * [Criteria of Assessment](/documents/TermPaper_VE2026_Yang.pdf)
   * Handouts
 
     [H1 Intro](/documents/VEHandout1_Intro.pdf)
