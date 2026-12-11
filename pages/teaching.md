@@ -28,6 +28,8 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
 
     [H8 Baehr 2011](/documents/VEHandout8_Baehr_2011.pdf)
 
+    [H9 Battaly 2008](../documents/VEHandout9_Battaly_2008.pdf)
+
   * Readings
 
     [W2 Gettier 1963](/documents/W1_Gettier_1963.pdf)
