@@ -8,8 +8,13 @@ permalink: /teaching/
 In Winter Semester 2026/27, I am teaching the following course at the MCMP.
 
 * Virtue Epistemology (BA)
-  * [Syllabus](/documents/Syllabus_VE_WS202627_Yang.pdf)
+  * [Syllabus](/documents/Syllabus_Nata__VE_WS2026.pdf)
   * [Criteria of Assessment](/documents/TermPaper_VE2026_Yang.pdf)
+  * [Declaration of authorship (LMU philosophy)](/documents/declaration-of-authorship-at-faculty-10-lmu-faculty-10.pdf) 
+  * Previous student presentation
+
+    [W8 Jiang (Baehr 2011)](/documents/W8_VE2026_StudentPre_Jiang.pdf)
+    
   * Handouts
 
     [H1 Intro](/documents/VEHandout1_Intro.pdf)
@@ -55,5 +60,3 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
     [W12 Beddor Pavese 2020](/documents/W12_Beddor_Pavese_2020.pdf)
 
     [W13 Miracchi 2015](/documents/W13_Miracchi_VE_2015.pdf)
-
-Please see [LSF]() for more information.
