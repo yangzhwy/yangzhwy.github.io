@@ -14,7 +14,7 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
   * Previous student presentation
 
     [W8 Jiang (Baehr 2011)](/documents/W8_VE2026_StudentPre_Jiang.pdf)
-    
+
   * Handouts
 
     [H1 Intro](/documents/VEHandout1_Intro.pdf)
@@ -34,6 +34,8 @@ In Winter Semester 2026/27, I am teaching the following course at the MCMP.
     [H8 Baehr 2011](/documents/VEHandout8_Baehr_2011.pdf)
 
     [H9 Battaly 2008](../documents/VEHandout9_Battaly_2008.pdf)
+    
+    [H10 Greco 2012](../documents/VEHandout10_Greco_2011.pdf)
 
   * Readings
 
